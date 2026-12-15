@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-15T08:00:00Z",
+  "_captured_run_id": "r_9d0d3472f6da492db5e5c221b1fb702d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.IRIS has 30 observations and 6 variables.",
+    "NOTE: PROC CLUSTER: 4 variables clustered using Centroid method",
+    "NOTE: The data set WORK.IRIS has 30 observations and 9 variables.",
+    "NOTE: PROCEDURE SGPLOT used"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_iris_cluster_analysis",
+  "source_file": "TSF task 2 Unsupervise ML (1).sas",
+  "source_blob_sha": "a06149e6fcac81458d35177040ec6cd817af0067",
+  "source_commit": "ca7390c176a9ed0c6c678ba82eeebfd9137bf4bd",
+  "notes": "Iris clustering script (MEANS, CLUSTER, TREE, CANDISC, SGPLOT); the PROC IMPORT of a local Iris.csv replaced by a 30-row inline sample with the same columns; analysis steps unchanged."
+}
